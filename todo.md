@@ -1,0 +1,5 @@
+- [ ] Remove "Tax Form" and "Purchase Order" logic/links to focus strictly on Invoices
+- [ ] Update `handleFileUpload` to support `multiple` files
+- [ ] Create a "Queue" UI to show list of uploaded files for batch processing
+- [ ] Update `runBatchProcessing` to iterate through the *uploaded file queue* instead of the static `SOURCE_DATA`
+- [ ] Ensure extraction logic is robust for the invoice examples (Globex, Soylent, etc.)
